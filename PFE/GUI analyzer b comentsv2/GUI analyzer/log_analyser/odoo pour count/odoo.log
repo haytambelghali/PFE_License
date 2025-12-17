@@ -1,0 +1,164 @@
+2025-04-19 00:19:35,802 1000 INFO user1 odoo.server: Starting server
+2025-04-19 00:19:36,802 1001 WARNING user2 odoo.model: Field deprecated
+2025-04-19 00:19:37,802 1002 INFO user3 odoo.http: Request received
+2025-04-19 00:19:38,802 1003 DEBUG user1 odoo.model: Fetching record
+2025-04-19 00:19:39,802 1004 ERROR user4 odoo.model: Failed to save record
+2025-04-19 00:19:40,802 1005 INFO user1 odoo.server: New connection
+2025-04-19 00:19:41,802 1006 INFO spam_user odoo.login: User attempted login
+2025-04-19 00:19:42,802 1007 INFO spam_user odoo.login: User attempted login
+2025-04-19 00:19:43,802 1008 INFO spam_user odoo.login: User attempted login
+2025-04-19 00:19:44,802 1009 INFO spam_user odoo.login: User attempted login
+2025-04-19 00:19:45,802 1010 INFO spam_user odoo.login: User attempted login
+2025-04-19 00:19:46,802 1011 INFO spam_user odoo.login: User attempted login
+2025-04-19 00:19:47,802 1012 INFO spam_user odoo.login: User attempted login
+2025-04-19 00:19:48,802 1013 INFO spam_user odoo.login: User attempted login
+2025-04-19 00:19:49,802 1014 INFO spam_user odoo.login: User attempted login
+2025-04-19 00:19:50,802 1015 INFO spam_user odoo.login: User attempted login
+2025-04-19 00:19:51,802 1016 INFO user2 odoo.server: Request finished
+2025-04-19 00:19:52,802 1017 INFO user3 odoo.server: Request finished
+2025-04-19 00:19:53,802 1018 INFO user1 odoo.model: Record updated
+2025-04-19 00:19:54,802 1019 INFO spam_user odoo.login: User attempted login
+2025-04-19 08:00:01,100 1000 INFO john odoo.models: Read res.partner id=15
+2025-04-19 08:00:03,210 1001 INFO alice odoo.models: Created sale.order id=33
+2025-04-19 08:00:04,305 1002 INFO bob odoo.models: Updated account.invoice id=17
+2025-04-19 08:00:06,410 1003 INFO karen odoo.http: GET /web/login status=200
+2025-04-19 08:00:07,512 1004 WARNING john odoo.models: Attempted to read archived res.users id=9
+2025-04-19 08:00:08,613 1005 INFO alice odoo.models: Read res.partner id=18
+2025-04-19 08:00:10,715 1006 INFO bob odoo.http: GET /web/dashboard status=200
+2025-04-19 08:00:12,820 1007 ERROR karen odoo.models: Failed to write account.invoice id=22
+2025-04-19 08:00:14,923 1008 INFO john odoo.models: Created stock.picking id=55
+2025-04-19 08:00:16,029 1009 WARNING alice odoo.http: GET /web/login status=404
+2025-04-19 08:00:18,134 1010 INFO bob odoo.models: Created res.partner id=27
+2025-04-19 08:00:19,235 1011 INFO karen odoo.models: Read account.payment id=12
+2025-04-19 08:00:21,338 1012 INFO john odoo.http: GET /web client status=200
+2025-04-19 08:00:23,443 1013 INFO alice odoo.models: Created crm.lead id=33
+2025-04-19 08:00:24,544 1014 WARNING bob odoo.models: Attempted delete of res.partner id=9
+2025-04-19 08:00:26,650 1015 INFO karen odoo.http: GET /web/logout status=200
+2025-04-19 08:00:27,751 1016 INFO john odoo.models: Created sale.order id=55
+2025-04-19 08:00:29,856 1017 ERROR alice odoo.models: Validation error on res.partner id=15
+2025-04-19 08:00:30,957 1018 INFO bob odoo.models: Read res.users id=19
+2025-04-19 08:00:32,058 1019 WARNING karen odoo.models: Failed permission for sale.order id=21
+2025-04-19 08:00:34,160 1020 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:00:34,260 1021 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:00:34,360 1022 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:00:34,460 1023 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:00:34,560 1024 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+...
+2025-04-19 08:03:45,890 1195 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:45,991 1196 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:46,092 1197 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:46,193 1198 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:46,294 1199 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:46,395 1200 INFO john odoo.models: Created res.partner id=56
+2025-04-19 08:03:46,395 1201 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:46,497 1202 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:46,598 1203 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:46,699 1204 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:46,801 1205 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:46,902 1206 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:47,003 1207 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:47,105 1208 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:47,206 1209 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:47,307 1210 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:47,410 1211 INFO john odoo.models: Created sale.order id=57
+2025-04-19 08:03:47,511 1212 INFO alice odoo.models: Read res.partner id=19
+2025-04-19 08:03:47,612 1213 INFO bob odoo.models: Created account.invoice id=18
+2025-04-19 08:03:47,715 1214 WARNING karen odoo.models: Failed permission for sale.order id=21
+2025-04-19 08:03:47,818 1215 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:47,919 1216 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:48,021 1217 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:48,122 1218 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:48,224 1219 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:48,325 1220 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:48,427 1221 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:48,529 1222 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:48,631 1223 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:48,733 1224 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:48,834 1225 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:48,937 1226 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:49,039 1227 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:49,142 1228 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:50,580 1242 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:50,683 1243 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:50,786 1244 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:50,890 1245 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:50,994 1246 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:51,097 1247 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:51,201 1248 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:51,305 1249 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:51,409 1250 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:51,512 1251 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:51,616 1252 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:51,720 1253 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:51,824 1254 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:51,928 1255 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:52,032 1256 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:52,136 1257 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:52,239 1258 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:52,343 1259 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:52,447 1260 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:52,551 1261 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:52,655 1262 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:52,759 1263 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:52,863 1264 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:52,967 1265 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:53,071 1266 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:53,175 1267 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:53,279 1268 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:53,383 1269 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:53,487 1270 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:53,590 1271 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:53,694 1272 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:53,797 1273 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+2025-04-19 08:03:53,901 1274 INFO spam_user odoo.http: LOGIN ATTEMPT status=401
+
+2025-04-19 09:15:31,101 4551 INFO alice odoo.models: Created sale.order id=101
+2025-04-19 09:15:31,202 4552 INFO bob odoo.models: Read account.invoice id=202
+2025-04-19 09:15:31,305 4553 DEBUG john odoo.http: /web/dataset/call_kw request received
+2025-04-19 09:15:31,410 4554 WARNING karen odoo.models: Failed permission for res.partner id=15
+2025-04-19 09:15:31,512 4555 INFO alice odoo.models: Updated sale.order id=101
+2025-04-19 09:15:31,616 4556 DEBUG bob odoo.http: GET /web/assets/css
+2025-04-19 09:15:31,719 4557 INFO john odoo.models: Created res.partner id=42
+2025-04-19 09:15:31,824 4558 WARNING karen odoo.models: Attempted write on restricted field
+2025-04-19 09:15:31,928 4559 DEBUG alice odoo.http: GET /web/webclient
+2025-04-19 09:15:32,031 4560 INFO bob odoo.models: Created account.move id=1001
+2025-04-19 09:15:32,137 4561 ERROR john odoo.sql_db: Cursor error while executing SELECT
+2025-04-19 09:15:32,242 4562 INFO alice odoo.models: Created sale.order.line id=55
+2025-04-19 09:15:32,347 4563 DEBUG bob odoo.http: GET /web/login
+2025-04-19 09:15:32,450 4564 WARNING karen odoo.models: User tried to delete record with restricted access
+2025-04-19 09:15:32,555 4565 INFO john odoo.models: Created purchase.order id=88
+2025-04-19 09:15:32,661 4566 DEBUG alice odoo.http: GET /web/menu
+2025-04-19 09:15:32,766 4567 INFO bob odoo.models: Created res.company id=3
+2025-04-19 09:15:32,870 4568 ERROR karen odoo.models: Constraint failed on res.partner
+2025-04-19 09:15:32,976 4569 DEBUG john odoo.http: GET /web/assets/img/logo.png
+2025-04-19 09:15:33,080 4570 WARNING alice odoo.models: Field required but empty for sale.order
+2025-04-19 09:15:33,185 4571 INFO bob odoo.models: Created crm.lead id=77
+2025-04-19 09:15:33,290 4572 DEBUG karen odoo.http: GET /web/settings
+2025-04-19 09:15:33,395 4573 INFO john odoo.models: Created account.payment id=9
+2025-04-19 09:15:33,502 4574 DEBUG alice odoo.http: GET /web/session/info
+2025-04-19 09:15:33,606 4575 WARNING bob odoo.models: Unauthorized access attempt
+2025-04-19 09:15:33,711 4576 INFO karen odoo.models: Created project.task id=12
+2025-04-19 09:15:33,817 4577 DEBUG john odoo.http: GET /web/view
+2025-04-19 09:15:33,922 4578 INFO alice odoo.models: Created stock.picking id=22
+2025-04-19 09:15:34,029 4579 WARNING bob odoo.models: Tried access to restricted field
+2025-04-19 09:15:34,134 4580 DEBUG karen odoo.http: GET /web/assets
+2025-04-19 09:15:34,242 4581 INFO john odoo.models: Created sale.order id=102
+2025-04-19 09:15:34,346 4582 WARNING alice odoo.models: User attempted restricted delete
+2025-04-19 09:15:34,450 4583 DEBUG bob odoo.http: GET /web/form/view
+2025-04-19 09:15:34,557 4584 INFO karen odoo.models: Created stock.move id=37
+2025-04-19 09:15:34,661 4585 ERROR john odoo.sql_db: IntegrityError while updating record
+2025-04-19 09:15:34,766 4586 DEBUG alice odoo.http: GET /web/logout
+2025-04-19 09:15:34,870 4587 WARNING bob odoo.models: Missing required field for account.invoice
+2025-04-19 09:15:34,976 4588 INFO karen odoo.models: Created res.users id=19
+2025-04-19 09:15:35,082 4589 DEBUG john odoo.http: GET /web/dataset/search_read
+2025-04-19 09:15:35,189 4590 INFO alice odoo.models: Created mail.message id=31
+2025-04-19 09:15:35,293 4591 WARNING bob odoo.models: Attempted access to restricted view
+2025-04-19 09:15:35,398 4592 DEBUG karen odoo.http: GET /web/locale
+2025-04-19 09:15:35,502 4593 INFO john odoo.models: Created ir.attachment id=55
+2025-04-19 09:15:35,609 4594 WARNING alice odoo.models: Failed access for stock.move
+2025-04-19 09:15:35,712 4595 DEBUG bob odoo.http: GET /web/custom/app
+2025-04-19 09:15:35,818 4596 INFO karen odoo.models: Created pos.order id=41
+2025-04-19 09:15:35,922 4597 ERROR john odoo.models: Failed write due to constraint
+2025-04-19 09:15:36,029 4598 DEBUG alice odoo.http: GET /web/assets
+2025-04-19 09:15:36,134 4599 INFO bob odoo.models: Created hr.employee id=72
+2025-04-19 09:15:36,242 4600 WARNING karen odoo.models: Field required but unset

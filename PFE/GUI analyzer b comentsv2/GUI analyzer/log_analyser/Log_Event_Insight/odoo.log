@@ -1,0 +1,124 @@
+2025-06-23 08:15:12,045 2341 INFO admin odoo.service.server: Odoo server started successfully
+2025-06-23 08:15:12,156 2341 INFO admin odoo.modules.loading: Loading module 'base'
+2025-06-23 08:15:12,267 2341 INFO admin odoo.modules.loading: Loading module 'web'
+2025-06-23 08:15:12,378 2341 INFO admin odoo.modules.loading: Loading module 'sale'
+2025-06-23 08:15:12,489 2341 DEBUG admin odoo.sql_db: ConnectionPool initialized with 5 connections
+2025-06-23 08:15:13,012 2341 INFO admin odoo.addons.base.models.ir_cron: Starting cron scheduler
+2025-06-23 08:15:13,123 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) starting
+2025-06-23 08:15:13,234 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) processed 156 records
+2025-06-23 08:15:13,345 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) completed
+2025-06-23 08:15:14,012 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'Mail: Fetch new emails' (2) starting
+2025-06-23 08:15:14,123 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'Mail: Fetch new emails' (2) processed 23 records
+2025-06-23 08:15:14,234 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'Mail: Fetch new emails' (2) completed
+2025-06-23 08:15:15,045 2341 INFO user1 odoo.http: HTTP request GET /web/login
+2025-06-23 08:15:15,156 2341 INFO user1 odoo.addons.web.controllers.main: User authentication successful
+2025-06-23 08:15:15,267 2341 DEBUG user1 odoo.addons.web.session: Session created for user 'user1'
+2025-06-23 08:15:16,012 2341 INFO user2 odoo.http: HTTP request POST /web/dataset/call_kw
+2025-06-23 08:15:16,123 2341 INFO user2 odoo.addons.sale.models.sale_order: Creating new sale order SO001
+2025-06-23 08:15:16,234 2341 DEBUG user2 odoo.addons.sale.models.sale_order: Validating sale order data
+2025-06-23 08:15:16,345 2341 INFO user2 odoo.addons.sale.models.sale_order: Sale order SO001 created successfully
+2025-06-23 08:15:17,012 2341 WARNING user2 odoo.addons.sale.models.sale_order: Product stock level low for product_id=42
+2025-06-23 08:15:17,123 2341 INFO user2 odoo.addons.stock.models.stock_quant: Stock level check completed
+2025-06-23 08:15:18,045 2341 INFO user3 odoo.http: HTTP request GET /web/action/load
+2025-06-23 08:15:18,156 2341 INFO user3 odoo.addons.account.models.account_move: Loading invoice INV001
+2025-06-23 08:15:18,267 2341 DEBUG user3 odoo.addons.account.models.account_move: Invoice validation started
+2025-06-23 08:15:18,378 2341 ERROR user3 odoo.addons.account.models.account_move: Invoice validation failed - missing journal entry
+2025-06-23 08:15:18,489 2341 WARNING user3 odoo.addons.account.models.account_move: Attempting to auto-create journal entry
+2025-06-23 08:15:18,567 2341 INFO user3 odoo.addons.account.models.account_move: Journal entry created automatically
+2025-06-23 08:15:18,678 2341 INFO user3 odoo.addons.account.models.account_move: Invoice INV001 validated successfully
+2025-06-23 08:15:19,012 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'Account: Bank synchronization' (3) starting
+2025-06-23 08:15:19,123 2341 DEBUG admin odoo.addons.account.models.account_bank_statement: Connecting to bank API
+2025-06-23 08:15:19,234 2341 ERROR admin odoo.addons.account.models.account_bank_statement: Bank API connection failed - timeout
+2025-06-23 08:15:19,345 2341 WARNING admin odoo.addons.account.models.account_bank_statement: Retrying bank connection in 30 seconds
+2025-06-23 08:15:19,456 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'Account: Bank synchronization' (3) failed
+2025-06-23 08:15:20,012 2341 INFO user4 odoo.http: HTTP request POST /web/binary/upload_attachment
+2025-06-23 08:15:20,123 2341 DEBUG user4 odoo.addons.base.models.ir_attachment: Processing file upload: document.pdf
+2025-06-23 08:15:20,234 2341 INFO user4 odoo.addons.base.models.ir_attachment: File uploaded successfully: document.pdf (2.3MB)
+2025-06-23 08:15:21,045 2341 INFO user1 odoo.addons.hr.models.hr_employee: Employee record updated for emp_001
+2025-06-23 08:15:21,156 2341 DEBUG user1 odoo.addons.hr.models.hr_employee: Salary information modified
+2025-06-23 08:15:21,267 2341 INFO user1 odoo.addons.hr.models.hr_employee: Employee change logged for audit
+2025-06-23 08:15:22,012 2341 WARNING user5 odoo.addons.website.models.website: Page load time exceeded 3 seconds
+2025-06-23 08:15:22,123 2341 DEBUG user5 odoo.addons.website.models.website: Analyzing page performance
+2025-06-23 08:15:22,234 2341 INFO user5 odoo.addons.website.models.website: Performance analysis completed
+2025-06-23 08:15:23,045 2341 ERROR user2 odoo.addons.sale.models.sale_order: Cannot confirm sale order SO001 - payment validation failed
+2025-06-23 08:15:23,156 2341 WARNING user2 odoo.addons.sale.models.sale_order: Customer credit limit exceeded
+2025-06-23 08:15:23,267 2341 INFO user2 odoo.addons.sale.models.sale_order: Sale order SO001 moved to pending approval
+2025-06-23 08:15:24,012 2341 CRITICAL admin odoo.sql_db: Database connection lost - attempting reconnection
+2025-06-23 08:15:24,123 2341 ERROR admin odoo.sql_db: Database reconnection failed - server unreachable
+2025-06-23 08:15:24,234 2341 ALERT admin odoo.service.server: System entering emergency mode
+2025-06-23 08:15:24,345 2341 CRITICAL admin odoo.service.server: All database operations suspended
+2025-06-23 08:15:24,456 2341 INFO admin odoo.service.server: Attempting database failover
+2025-06-23 08:15:25,012 2341 INFO admin odoo.sql_db: Database connection restored
+2025-06-23 08:15:25,123 2341 INFO admin odoo.service.server: Normal operations resumed
+2025-06-23 08:15:25,234 2341 INFO admin odoo.service.server: System recovery completed
+2025-06-23 08:15:26,045 2341 INFO user6 odoo.http: HTTP request GET /shop
+2025-06-23 08:15:26,156 2341 DEBUG user6 odoo.addons.website_sale.controllers.main: Loading shop page
+2025-06-23 08:15:26,267 2341 INFO user6 odoo.addons.website_sale.controllers.main: Shop page loaded with 145 products
+2025-06-23 08:15:27,012 2341 INFO user7 odoo.addons.purchase.models.purchase_order: Creating purchase order PO001
+2025-06-23 08:15:27,123 2341 DEBUG user7 odoo.addons.purchase.models.purchase_order: Validating vendor information
+2025-06-23 08:15:27,234 2341 WARNING user7 odoo.addons.purchase.models.purchase_order: Vendor payment terms not configured
+2025-06-23 08:15:27,345 2341 INFO user7 odoo.addons.purchase.models.purchase_order: Using default payment terms
+2025-06-23 08:15:27,456 2341 INFO user7 odoo.addons.purchase.models.purchase_order: Purchase order PO001 created successfully
+2025-06-23 08:15:28,012 2341 ERROR user8 odoo.addons.stock.models.stock_picking: Stock picking validation failed - location not found
+2025-06-23 08:15:28,123 2341 WARNING user8 odoo.addons.stock.models.stock_picking: Creating missing stock location
+2025-06-23 08:15:28,234 2341 INFO user8 odoo.addons.stock.models.stock_picking: Stock location created automatically
+2025-06-23 08:15:28,345 2341 INFO user8 odoo.addons.stock.models.stock_picking: Stock picking validated successfully
+2025-06-23 08:15:29,012 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'Stock: Update inventory' (4) starting
+2025-06-23 08:15:29,123 2341 DEBUG admin odoo.addons.stock.models.stock_quant: Calculating stock levels
+2025-06-23 08:15:29,234 2341 INFO admin odoo.addons.stock.models.stock_quant: Stock update completed - 234 products processed
+2025-06-23 08:15:29,345 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'Stock: Update inventory' (4) completed
+2025-06-23 08:15:30,012 2341 WARNING user9 odoo.addons.project.models.project_task: Task deadline approaching - task_001
+2025-06-23 08:15:30,123 2341 INFO user9 odoo.addons.project.models.project_task: Notification sent to responsible user
+2025-06-23 08:15:30,234 2341 DEBUG user9 odoo.addons.project.models.project_task: Task status updated to 'urgent'
+2025-06-23 08:15:31,045 2341 ERROR user10 odoo.addons.mail.models.mail_template: Email template rendering failed - missing variable
+2025-06-23 08:15:31,156 2341 WARNING user10 odoo.addons.mail.models.mail_template: Using fallback email template
+2025-06-23 08:15:31,267 2341 INFO user10 odoo.addons.mail.models.mail_template: Email sent successfully with fallback template
+2025-06-23 08:15:32,012 2341 INFO user3 odoo.addons.account.models.account_move: Creating invoice INV002
+2025-06-23 08:15:32,123 2341 DEBUG user3 odoo.addons.account.models.account_move: Invoice validation started
+2025-06-23 08:15:32,234 2341 INFO user3 odoo.addons.account.models.account_move: Invoice INV002 created and validated
+2025-06-23 08:15:33,045 2341 CRITICAL user11 odoo.addons.payment.models.payment_transaction: Payment processing failed - gateway timeout
+2025-06-23 08:15:33,156 2341 ERROR user11 odoo.addons.payment.models.payment_transaction: Transaction rolled back - payment_001
+2025-06-23 08:15:33,267 2341 ALERT user11 odoo.addons.payment.models.payment_transaction: Multiple payment failures detected
+2025-06-23 08:15:33,378 2341 WARNING user11 odoo.addons.payment.models.payment_transaction: Payment gateway marked as unstable
+2025-06-23 08:15:33,489 2341 INFO user11 odoo.addons.payment.models.payment_transaction: Switching to backup payment gateway
+2025-06-23 08:15:34,012 2341 INFO user12 odoo.addons.crm.models.crm_lead: New lead created - lead_001
+2025-06-23 08:15:34,123 2341 DEBUG user12 odoo.addons.crm.models.crm_lead: Lead scoring calculation started
+2025-06-23 08:15:34,234 2341 INFO user12 odoo.addons.crm.models.crm_lead: Lead scored 85/100 - high priority
+2025-06-23 08:15:34,345 2341 INFO user12 odoo.addons.crm.models.crm_lead: Lead assigned to sales team
+2025-06-23 08:15:35,012 2341 WARNING user13 odoo.addons.website.models.website: SSL certificate expires in 7 days
+2025-06-23 08:15:35,123 2341 INFO user13 odoo.addons.website.models.website: Certificate renewal notification sent
+2025-06-23 08:15:36,045 2341 ERROR user14 odoo.addons.mrp.models.mrp_production: Manufacturing order validation failed - BOM not found
+2025-06-23 08:15:36,156 2341 WARNING user14 odoo.addons.mrp.models.mrp_production: Creating default BOM for product
+2025-06-23 08:15:36,267 2341 INFO user14 odoo.addons.mrp.models.mrp_production: Manufacturing order created with default BOM
+2025-06-23 08:15:37,012 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'MRP: Update production schedules' (5) starting
+2025-06-23 08:15:37,123 2341 DEBUG admin odoo.addons.mrp.models.mrp_production: Recalculating production schedules
+2025-06-23 08:15:37,234 2341 INFO admin odoo.addons.mrp.models.mrp_production: 12 production orders rescheduled
+2025-06-23 08:15:37,345 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'MRP: Update production schedules' (5) completed
+2025-06-23 08:15:38,012 2341 WARNING user15 odoo.addons.fleet.models.fleet_vehicle: Vehicle maintenance overdue - vehicle_001
+2025-06-23 08:15:38,123 2341 INFO user15 odoo.addons.fleet.models.fleet_vehicle: Maintenance reminder sent to manager
+2025-06-23 08:15:38,234 2341 DEBUG user15 odoo.addons.fleet.models.fleet_vehicle: Vehicle status updated to 'maintenance required'
+2025-06-23 08:15:39,045 2341 ERROR user2 odoo.addons.sale.models.sale_order: Sale order SO001 cancellation failed - already invoiced
+2025-06-23 08:15:39,156 2341 WARNING user2 odoo.addons.sale.models.sale_order: Cannot cancel invoiced sale order
+2025-06-23 08:15:39,267 2341 INFO user2 odoo.addons.sale.models.sale_order: Sale order SO001 marked for manual review
+2025-06-23 08:15:40,012 2341 INFO user16 odoo.addons.calendar.models.calendar_event: Meeting scheduled - meeting_001
+2025-06-23 08:15:40,123 2341 DEBUG user16 odoo.addons.calendar.models.calendar_event: Sending calendar invitations
+2025-06-23 08:15:40,234 2341 INFO user16 odoo.addons.calendar.models.calendar_event: Calendar invitations sent to 5 attendees
+2025-06-23 08:15:41,045 2341 CRITICAL admin odoo.service.server: Memory usage exceeded 90% threshold
+2025-06-23 08:15:41,156 2341 ALERT admin odoo.service.server: System performance degraded
+2025-06-23 08:15:41,267 2341 WARNING admin odoo.service.server: Garbage collection triggered
+2025-06-23 08:15:41,378 2341 INFO admin odoo.service.server: Memory usage reduced to 75%
+2025-06-23 08:15:41,489 2341 INFO admin odoo.service.server: System performance restored
+2025-06-23 08:15:42,012 2341 ERROR user17 odoo.addons.survey.models.survey_survey: Survey response validation failed - missing required fields
+2025-06-23 08:15:42,123 2341 WARNING user17 odoo.addons.survey.models.survey_survey: Partial survey response saved
+2025-06-23 08:15:42,234 2341 INFO user17 odoo.addons.survey.models.survey_survey: User notified about missing fields
+2025-06-23 08:15:43,045 2341 INFO user18 odoo.addons.helpdesk.models.helpdesk_ticket: Support ticket created - ticket_001
+2025-06-23 08:15:43,156 2341 DEBUG user18 odoo.addons.helpdesk.models.helpdesk_ticket: Ticket categorization started
+2025-06-23 08:15:43,267 2341 INFO user18 odoo.addons.helpdesk.models.helpdesk_ticket: Ticket assigned to support team
+2025-06-23 08:15:43,378 2341 INFO user18 odoo.addons.helpdesk.models.helpdesk_ticket: Auto-response sent to customer
+2025-06-23 08:15:44,012 2341 WARNING user19 odoo.addons.pos.models.pos_session: POS session cash discrepancy detected
+2025-06-23 08:15:44,123 2341 INFO user19 odoo.addons.pos.models.pos_session: Cash count verification required
+2025-06-23 08:15:44,234 2341 DEBUG user19 odoo.addons.pos.models.pos_session: Generating cash discrepancy report
+2025-06-23 08:15:45,045 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'Cleanup: Remove old logs' (6) starting
+2025-06-23 08:15:45,156 2341 DEBUG admin odoo.addons.base.models.ir_logging: Identifying old log entries
+2025-06-23 08:15:45,267 2341 INFO admin odoo.addons.base.models.ir_logging: 1,247 old log entries removed
+2025-06-23 08:15:45,378 2341 INFO admin odoo.addons.base.models.ir_cron: Job 'Cleanup: Remove old logs' (6) completed

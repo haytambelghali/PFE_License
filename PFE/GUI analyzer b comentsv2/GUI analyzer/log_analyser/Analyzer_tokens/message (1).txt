@@ -1,0 +1,202 @@
+import subprocess
+import sys
+import datetime
+from collections import defaultdict
+import re
+import os
+import statistics
+
+def install_and_import(package):
+    import importlib
+    try:
+        return importlib.import_module(package)
+    except ImportError:
+        subprocess.check_call([sys.executable, "-m", "pip", "install", package])
+        return importlib.import_module(package)
+
+plt = install_and_import("matplotlib.pyplot")
+import matplotlib.dates as mdates
+
+def categorize_log(line):
+    line_lower = line.lower()
+    
+    # D'abord vérifier les mots-clés spécifiques (comme ALERT et NOTICE qui apparaissent en majuscules dans les logs)
+    if "alert" in line_lower:
+        return "alert"
+    if "notice" in line_lower:
+        return "notice"
+    if "critical" in line_lower:
+        return "critical"
+    
+    # Ensuite vérifier les messages positifs (non erreur)
+    if any(neg in line_lower for neg in ["no error", "without error", "no exception"]):
+        return "info"
+    
+    # Puis vérifier les autres niveaux de log
+    if any(word in line_lower for word in ["error", "exception", "failed"]):
+        return "error"
+    elif any(word in line_lower for word in ["warning", "warn"]):
+        return "warning"
+    elif any(word in line_lower for word in ["debug", "trace"]):
+        return "debug"
+    
+    # Par défaut, catégorie info
+    return "info"
+
+def extract_user(line):
+    match = re.search(r"\d{4}\s+(INFO|ERROR|WARNING|DEBUG|TRACE|NOTICE|CRITICAL|ALERT)\s+(\w+)", line, re.IGNORECASE)
+    if match:
+        return match.group(2).lower()
+    return "unknown"
+
+def extract_timestamp(line):
+    match = re.match(r"(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2},\d{3})", line)
+    if match:
+        try:
+            return datetime.datetime.strptime(match.group(1), "%Y-%m-%d %H:%M:%S,%f")
+        except ValueError:
+            return None
+    return None
+
+log_file_paths = []
+for arg in sys.argv[1:]:
+    if not arg.startswith("--"):
+        log_file_paths.append(arg)
+
+if not log_file_paths:
+    print("Error: At least one log file path argument is required.")
+    exit(1)
+
+lines = []
+for path in log_file_paths:
+    try:
+        with open(path, "r", encoding="utf-8", errors="replace") as f:
+            lines.extend([line.strip() for line in f if line.strip()])
+    except FileNotFoundError:
+        print(f"Error: Log file {path} not found.")
+        exit(1)
+
+user_stats = defaultdict(lambda: defaultdict(int))
+time_series = defaultdict(lambda: defaultdict(int))
+
+for line in lines:
+    category = categorize_log(line)
+    user = extract_user(line)
+    timestamp = extract_timestamp(line)
+    user_stats[user][category] += 1
+    if timestamp:
+        time_series[category][timestamp] += 1
+
+users = sorted(user_stats.keys())
+categories = sorted(set(cat for stats in user_stats.values() for cat in stats.keys()))
+colors = {
+    "error": "#E74C3C",
+    "warning": "#F1C40F",
+    "info": "#3498DB",
+    "debug": "#9B59B6",
+    "trace": "#95A5A6",
+    "notice": "#1ABC9C",
+    "critical": "#C0392B",
+    "alert": "#D35400"
+}
+
+x = range(len(users))
+bar_width = 0.15
+
+plt.figure(figsize=(16, 8))
+for i, cat in enumerate(categories):
+    values = [user_stats[user].get(cat, 0) for user in users]
+    plt.bar([x_pos + i * bar_width for x_pos in x], values, width=bar_width, label=cat.upper(), color=colors.get(cat, "#7f8c8d"))
+
+plt.xticks([x_pos + bar_width * (len(categories) / 2) for x_pos in x], users, rotation=45)
+plt.ylabel("Number of Logs")
+plt.title("Number of Logs by User and Log Type")
+plt.legend()
+plt.grid(axis="y", linestyle="--", alpha=0.3)
+plt.tight_layout()
+
+total_counts = defaultdict(int)
+for user in user_stats:
+    for cat in user_stats[user]:
+        total_counts[cat] += user_stats[user][cat]
+
+plt.figure(figsize=(6, 6))
+plt.pie(
+    [total_counts[cat] for cat in categories],
+    labels=[cat.upper() for cat in categories],
+    colors=[colors.get(cat, "#7f8c8d") for cat in categories],
+    autopct='%1.1f%%',
+    startangle=140
+)
+plt.title("Overall Log Type Distribution")
+plt.tight_layout()
+
+# === Calcul du coefficient de menace ===
+severity_scale = {
+    "debug": 1,
+    "info": 2,
+    "notice": 3,
+    "warning": 4,
+    "error": 5,
+    "critical": 6,
+    "alert": 7
+}
+
+user_threat_score = {}
+for user, logs in user_stats.items():
+    score = 0
+    for category, count in logs.items():
+        weight = severity_scale.get(category, 0)
+        score += count * weight
+    user_threat_score[user] = score
+
+# === Calcul du seuil dynamique basé sur moyenne + 2*écart-type ===
+    dynamic_threshold = 30
+
+
+
+# Identification des utilisateurs critiques
+critical_users = {user: score for user, score in user_threat_score.items() if score >= dynamic_threshold}
+
+if critical_users:
+    print("\nUTILISATEURS À ANALYSER (score >= seuil dynamique) :")
+    for user, score in critical_users.items():
+        print(f" - {user} : score = {score}")
+else:
+    print("\nAucun utilisateur n'a dépassé le seuil dynamique.")
+
+# === Affichage du graphique avec seuil ===
+sorted_threat_scores = dict(sorted(user_threat_score.items(), key=lambda item: item[1], reverse=True))
+
+plt.figure(figsize=(14, 6))
+plt.bar(sorted_threat_scores.keys(), sorted_threat_scores.values(), color="#e67e22")
+plt.axhline(y=dynamic_threshold, color='red', linestyle='--', linewidth=2, label=f'Seuil critique ({dynamic_threshold:.2f})')
+plt.xticks(rotation=45)
+plt.ylabel("Threat Coefficient")
+plt.title("Threat Coefficient per User (based on log severity)")
+plt.legend()
+plt.tight_layout()
+
+# === Enregistrement des images si demandé ===
+if "--save-images" in sys.argv:
+    save_folder = sys.argv[sys.argv.index("--save-images") + 1]
+    bar_chart_path = os.path.join(save_folder, "analyzer_tokens_bar_chart.png")
+    pie_chart_path = os.path.join(save_folder, "analyzer_tokens_pie_chart.png")
+    threat_chart_path = os.path.join(save_folder, "user_threat_coefficients.png")
+    plt.figure(1)
+    plt.savefig(bar_chart_path)
+    plt.figure(2)
+    plt.savefig(pie_chart_path)
+    plt.figure(3)
+    plt.savefig(threat_chart_path)
+    print(f"Saved images to {save_folder}")
+else:
+    plt.show()
+
+print("""
+This visualization provides a comprehensive analysis of log entries by user and log type.
+- The grouped bar chart shows the count of each log type per user.
+- The pie chart displays the overall distribution of log types.
+- The new bar chart shows a calculated 'threat coefficient' per user based on log severity.
+- A red dashed line indicates the critical threshold.
+""")

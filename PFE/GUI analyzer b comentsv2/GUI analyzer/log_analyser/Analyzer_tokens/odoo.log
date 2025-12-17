@@ -1,0 +1,100 @@
+2025-04-06 16:03:14,706 1234 INFO Haytam odoo.fields: Job 'Mail Queue Cleanup' (720) processed 35 records
+2025-04-06 15:05:15,768 1234 DEBUG Haytam odoo.sql_db: Job Mail Queue Cleanup started at 15:05:40
+2025-04-06 16:03:36,125 1234 ERROR Haytam odoo.fields: Failed to validate invoice INV/2025/541 - Missing partner
+2025-04-06 15:05:44,253 1234 NOTICE Haytam odoo.osv.orm: Unusual activity detected in model res.partner
+2025-04-06 15:55:40,465 1234 ALERT Haytam odoo.addons.base.models.ir_cron: User Haytam escalated to root privileges unexpectedly
+2025-04-06 16:09:11,920 1234 DEBUG Haytam odoo.http: Field cache hit for model res.partner
+2025-04-06 15:34:03,840 1234 INFO Haytam odoo.api: Scheduled job completed
+2025-04-06 15:01:27,300 1234 INFO Haytam odoo.addons.account.models.account_invoice: Job 'Session GC' (134) processed 27 records
+2025-04-06 15:11:39,945 1234 INFO Haytam odoo.http: Scheduled job completed
+2025-04-06 16:01:27,144 1234 CRITICAL Haytam odoo.osv.orm: Main database corruption suspected
+2025-04-06 15:24:40,763 1234 NOTICE Yassine odoo.addons.account.models.account_invoice: Backup completed with warnings
+2025-04-06 16:10:15,325 1234 INFO Yassine odoo.fields: User logged in successfully
+2025-04-06 15:47:07,649 1234 ALERT Yassine odoo.api: Security breach detected from IP 10.0.0.148
+2025-04-06 15:05:02,963 1234 ERROR Yassine odoo.osv.orm: Failed to validate invoice INV/2025/139 - Missing partner
+2025-04-06 15:54:21,265 1234 CRITICAL Yassine odoo.http: Server temperature too high - shutting down
+2025-04-06 15:17:47,932 1234 DEBUG Yassine odoo.addons.base.models.ir_cron: Field cache hit for model account.invoice
+2025-04-06 15:31:04,131 1234 CRITICAL Yassine odoo.models.unlink: Main database corruption suspected
+2025-04-06 15:45:11,868 1234 ALERT Yassine odoo.api: User Yassine escalated to root privileges unexpectedly
+2025-04-06 15:07:47,949 1234 ERROR Yassine odoo.osv.orm: Database integrity error on record 170
+2025-04-06 15:06:10,671 1234 INFO Yassine odoo.models.unlink: Job 'Mail Queue Cleanup' (89) processed 19 records
+2025-04-06 15:02:06,215 1234 INFO Khadija odoo.sql_db: Job 'Invoice Check' (234) processed 37 records
+2025-04-06 15:57:39,302 1234 CRITICAL Khadija odoo.api: Server temperature too high - shutting down
+2025-04-06 16:16:45,225 1234 ERROR Khadija odoo.models.unlink: Database integrity error on record 926
+2025-04-06 15:54:47,822 1234 DEBUG Khadija odoo.fields: Field cache hit for model account.invoice
+2025-04-06 15:49:26,648 1234 ALERT Khadija odoo.addons.account.models.account_invoice: Security breach detected from IP 10.0.0.156
+2025-04-06 15:52:19,543 1234 DEBUG Khadija odoo.fields: Job Mail Queue Cleanup started at 15:52:38
+2025-04-06 16:11:48,643 1234 ALERT Khadija odoo.osv.orm: User Khadija escalated to root privileges unexpectedly
+2025-04-06 15:56:12,827 1234 ERROR Khadija odoo.addons.account.models.account_invoice: Exception while processing job ID 645 - Object not found
+2025-04-06 15:23:46,726 1234 NOTICE Khadija odoo.fields: Unusual activity detected in model account.invoice
+2025-04-06 15:54:53,893 1234 ERROR Khadija odoo.api: Database integrity error on record 87
+2025-04-06 15:24:29,859 1234 DEBUG Omar odoo.http: Query executed in 205 ms
+2025-04-06 15:41:38,778 1234 ALERT Omar odoo.addons.base.models.ir_cron: Security breach detected from IP 10.0.0.140
+2025-04-06 15:35:02,218 1234 WARNING Omar odoo.sql_db: Rate limit exceeded for IP 192.168.1.145
+2025-04-06 15:35:00,632 1234 CRITICAL Omar odoo.addons.base.models.ir_cron: Main database corruption suspected
+2025-04-06 16:11:44,293 1234 NOTICE Omar odoo.http: Backup completed with warnings
+2025-04-06 15:45:44,658 1234 ERROR Omar odoo.sql_db: Exception while processing job ID 203 - Object not found
+2025-04-06 15:46:33,993 1234 NOTICE Omar odoo.addons.base.models.ir_cron: Unusual activity detected in model res.partner
+2025-04-06 16:04:20,874 1234 NOTICE Omar odoo.fields: Backup completed with warnings
+2025-04-06 15:46:15,936 1234 CRITICAL Omar odoo.models.unlink: Main database corruption suspected
+2025-04-06 15:46:01,747 1234 ALERT Omar odoo.api: Security breach detected from IP 10.0.0.42
+2025-04-06 15:28:55,283 1234 CRITICAL Rania odoo.api: Main database corruption suspected
+2025-04-06 15:27:26,867 1234 NOTICE Rania odoo.fields: Backup completed with warnings
+2025-04-06 16:17:04,730 1234 CRITICAL Rania odoo.models.unlink: Main database corruption suspected
+2025-04-06 16:04:11,753 1234 NOTICE Rania odoo.sql_db: Backup completed with warnings
+2025-04-06 16:21:25,844 1234 NOTICE Rania odoo.api: Backup completed with warnings
+2025-04-06 15:09:45,957 1234 NOTICE Rania odoo.api: Unusual activity detected in model account.invoice
+2025-04-06 15:22:01,425 1234 DEBUG Rania odoo.osv.orm: Job Mail Queue Cleanup started at 15:22:22
+2025-04-06 16:04:39,160 1234 DEBUG Rania odoo.sql_db: Job Invoice Check started at 16:05:38
+2025-04-06 15:59:57,637 1234 ALERT Rania odoo.osv.orm: User Rania escalated to root privileges unexpectedly
+2025-04-06 16:01:29,778 1234 WARNING Rania odoo.models.unlink: User tried to delete product.product(590) without access rights
+2025-04-06 15:14:14,862 1234 ERROR Soufiane odoo.fields: Database integrity error on record 423
+2025-04-06 15:19:43,561 1234 NOTICE Soufiane odoo.osv.orm: Backup completed with warnings
+2025-04-06 16:05:38,758 1234 ERROR Soufiane odoo.osv.orm: Exception while processing job ID 412 - Object not found
+2025-04-06 16:18:08,538 1234 ALERT Soufiane odoo.models.unlink: Security breach detected from IP 10.0.0.148
+2025-04-06 16:01:54,667 1234 ERROR Soufiane odoo.addons.base.models.ir_cron: Failed to validate invoice INV/2025/449 - Missing partner
+2025-04-06 15:07:22,587 1234 ERROR Soufiane odoo.addons.base.models.ir_cron: Failed to validate invoice INV/2025/910 - Missing partner
+2025-04-06 16:10:02,834 1234 CRITICAL Soufiane odoo.sql_db: Server temperature too high - shutting down
+2025-04-06 15:43:20,222 1234 ERROR Soufiane odoo.http: Exception while processing job ID 518 - Object not found
+2025-04-06 15:05:17,141 1234 NOTICE Soufiane odoo.addons.base.models.ir_cron: Unusual activity detected in model res.partner
+2025-04-06 16:04:30,906 1234 DEBUG Soufiane odoo.api: Query executed in 125 ms
+2025-04-06 16:10:42,747 1234 ALERT Amina odoo.addons.account.models.account_invoice: Security breach detected from IP 10.0.0.57
+2025-04-06 15:22:51,277 1234 WARNING Amina odoo.osv.orm: User tried to delete product.product(969) without access rights
+2025-04-06 16:12:56,524 1234 CRITICAL Amina odoo.models.unlink: Main database corruption suspected
+2025-04-06 16:15:16,836 1234 ALERT Amina odoo.api: User Amina escalated to root privileges unexpectedly
+2025-04-06 16:22:22,318 1234 WARNING Amina odoo.fields: Deprecated field used in model res.partner
+2025-04-06 16:05:35,990 1234 NOTICE Amina odoo.addons.account.models.account_invoice: Unusual activity detected in model account.invoice
+2025-04-06 15:56:07,932 1234 WARNING Amina odoo.addons.base.models.ir_cron: Rate limit exceeded for IP 192.168.1.251
+2025-04-06 15:54:02,660 1234 INFO Amina odoo.api: User logged in successfully
+2025-04-06 15:19:49,751 1234 CRITICAL Amina odoo.sql_db: Server temperature too high - shutting down
+2025-04-06 15:01:25,144 1234 DEBUG Amina odoo.sql_db: Query executed in 15 ms
+2025-04-06 16:00:01,663 1234 DEBUG Hicham odoo.http: Job Mail Queue Cleanup started at 16:00:34
+2025-04-06 16:10:07,186 1234 CRITICAL Hicham odoo.addons.account.models.account_invoice: Main database corruption suspected
+2025-04-06 15:27:29,728 1234 ALERT Hicham odoo.osv.orm: Security breach detected from IP 10.0.0.246
+2025-04-06 15:56:04,227 1234 DEBUG Hicham odoo.addons.account.models.account_invoice: Query executed in 167 ms
+2025-04-06 15:42:04,167 1234 CRITICAL Hicham odoo.sql_db: Main database corruption suspected
+2025-04-06 15:27:46,630 1234 ALERT Hicham odoo.api: User Hicham escalated to root privileges unexpectedly
+2025-04-06 16:20:27,473 1234 ERROR Hicham odoo.api: Exception while processing job ID 603 - Object not found
+2025-04-06 15:12:15,440 1234 DEBUG Hicham odoo.addons.account.models.account_invoice: Job Invoice Check started at 15:12:19
+2025-04-06 16:15:07,121 1234 INFO Hicham odoo.api: Scheduled job completed
+2025-04-06 15:38:05,761 1234 ALERT Hicham odoo.models.unlink: Security breach detected from IP 10.0.0.100
+2025-04-06 15:52:12,791 1234 ALERT Fatima odoo.http: User Fatima escalated to root privileges unexpectedly
+2025-04-06 15:11:24,357 1234 NOTICE Fatima odoo.http: Unusual activity detected in model product.product
+2025-04-06 16:18:46,156 1234 WARNING Fatima odoo.sql_db: User tried to delete product.product(680) without access rights
+2025-04-06 15:34:07,308 1234 CRITICAL Fatima odoo.sql_db: Server temperature too high - shutting down
+2025-04-06 15:14:03,327 1234 WARNING Fatima odoo.sql_db: Rate limit exceeded for IP 192.168.1.14
+2025-04-06 15:59:45,520 1234 ERROR Fatima odoo.fields: Exception while processing job ID 446 - Object not found
+2025-04-06 15:36:42,166 1234 ERROR Fatima odoo.api: Exception while processing job ID 443 - Object not found
+2025-04-06 15:51:49,240 1234 INFO Fatima odoo.http: HTTP Request from 192.168.1.243 - /web/login
+2025-04-06 16:10:44,303 1234 WARNING Fatima odoo.addons.account.models.account_invoice: Deprecated field used in model product.product
+2025-04-06 15:21:53,337 1234 NOTICE Fatima odoo.addons.account.models.account_invoice: Unusual activity detected in model account.invoice
+2025-04-06 15:44:33,837 1234 ALERT Ahmed odoo.addons.base.models.ir_cron: Security breach detected from IP 10.0.0.235
+2025-04-06 15:17:18,439 1234 WARNING Ahmed odoo.http: Deprecated field used in model product.product
+2025-04-06 16:19:13,340 1234 NOTICE Ahmed odoo.sql_db: Backup completed with warnings
+2025-04-06 15:25:30,790 1234 ERROR Ahmed odoo.models.unlink: Exception while processing job ID 910 - Object not found
+2025-04-06 15:00:01,172 1234 INFO Ahmed odoo.api: HTTP Request from 192.168.1.225 - /web/login
+2025-04-06 15:23:58,405 1234 CRITICAL Ahmed odoo.sql_db: Server temperature too high - shutting down
+2025-04-06 15:14:26,497 1234 WARNING Ahmed odoo.models.unlink: Deprecated field used in model res.partner
+2025-04-06 15:55:46,305 1234 INFO Ahmed odoo.sql_db: HTTP Request from 192.168.1.29 - /web/login
+2025-04-06 15:29:22,152 1234 INFO Ahmed odoo.api: Job 'Session GC' (542) processed 11 records
+2025-04-06 15:10:13,123 1234 ERROR Ahmed odoo.http: Exception while processing job ID 306 - Object not found

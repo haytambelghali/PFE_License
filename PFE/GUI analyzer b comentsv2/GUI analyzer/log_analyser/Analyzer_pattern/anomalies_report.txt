@@ -1,0 +1,25 @@
+Line 3 | Pattern: Failed | Log: 2025-04-06 16:03:36,125 1234 ERROR Haytam odoo.fields: Failed to validate invoice INV/2025/541 - Missing partner
+Line 11 | Pattern: WARNING | Log: 2025-04-06 15:24:40,763 1234 NOTICE Yassine odoo.addons.account.models.account_invoice: Backup completed with warnings
+Line 14 | Pattern: Failed | Log: 2025-04-06 15:05:02,963 1234 ERROR Yassine odoo.osv.orm: Failed to validate invoice INV/2025/139 - Missing partner
+Line 19 | Pattern: ERROR | Log: 2025-04-06 15:07:47,949 1234 ERROR Yassine odoo.osv.orm: Database integrity error on record 170
+Line 23 | Pattern: ERROR | Log: 2025-04-06 16:16:45,225 1234 ERROR Khadija odoo.models.unlink: Database integrity error on record 926
+Line 28 | Pattern: Object not found | Log: 2025-04-06 15:56:12,827 1234 ERROR Khadija odoo.addons.account.models.account_invoice: Exception while processing job ID 645 - Object not found
+Line 30 | Pattern: ERROR | Log: 2025-04-06 15:54:53,893 1234 ERROR Khadija odoo.api: Database integrity error on record 87
+Line 35 | Pattern: WARNING | Log: 2025-04-06 16:11:44,293 1234 NOTICE Omar odoo.http: Backup completed with warnings
+Line 36 | Pattern: Object not found | Log: 2025-04-06 15:45:44,658 1234 ERROR Omar odoo.sql_db: Exception while processing job ID 203 - Object not found
+Line 38 | Pattern: WARNING | Log: 2025-04-06 16:04:20,874 1234 NOTICE Omar odoo.fields: Backup completed with warnings
+Line 42 | Pattern: WARNING | Log: 2025-04-06 15:27:26,867 1234 NOTICE Rania odoo.fields: Backup completed with warnings
+Line 44 | Pattern: WARNING | Log: 2025-04-06 16:04:11,753 1234 NOTICE Rania odoo.sql_db: Backup completed with warnings
+Line 45 | Pattern: WARNING | Log: 2025-04-06 16:21:25,844 1234 NOTICE Rania odoo.api: Backup completed with warnings
+Line 51 | Pattern: ERROR | Log: 2025-04-06 15:14:14,862 1234 ERROR Soufiane odoo.fields: Database integrity error on record 423
+Line 52 | Pattern: WARNING | Log: 2025-04-06 15:19:43,561 1234 NOTICE Soufiane odoo.osv.orm: Backup completed with warnings
+Line 53 | Pattern: Object not found | Log: 2025-04-06 16:05:38,758 1234 ERROR Soufiane odoo.osv.orm: Exception while processing job ID 412 - Object not found
+Line 55 | Pattern: Failed | Log: 2025-04-06 16:01:54,667 1234 ERROR Soufiane odoo.addons.base.models.ir_cron: Failed to validate invoice INV/2025/449 - Missing partner
+Line 56 | Pattern: Failed | Log: 2025-04-06 15:07:22,587 1234 ERROR Soufiane odoo.addons.base.models.ir_cron: Failed to validate invoice INV/2025/910 - Missing partner
+Line 58 | Pattern: Object not found | Log: 2025-04-06 15:43:20,222 1234 ERROR Soufiane odoo.http: Exception while processing job ID 518 - Object not found
+Line 77 | Pattern: Object not found | Log: 2025-04-06 16:20:27,473 1234 ERROR Hicham odoo.api: Exception while processing job ID 603 - Object not found
+Line 86 | Pattern: Object not found | Log: 2025-04-06 15:59:45,520 1234 ERROR Fatima odoo.fields: Exception while processing job ID 446 - Object not found
+Line 87 | Pattern: Object not found | Log: 2025-04-06 15:36:42,166 1234 ERROR Fatima odoo.api: Exception while processing job ID 443 - Object not found
+Line 93 | Pattern: WARNING | Log: 2025-04-06 16:19:13,340 1234 NOTICE Ahmed odoo.sql_db: Backup completed with warnings
+Line 94 | Pattern: Object not found | Log: 2025-04-06 15:25:30,790 1234 ERROR Ahmed odoo.models.unlink: Exception while processing job ID 910 - Object not found
+Line 100 | Pattern: Object not found | Log: 2025-04-06 15:10:13,123 1234 ERROR Ahmed odoo.http: Exception while processing job ID 306 - Object not found

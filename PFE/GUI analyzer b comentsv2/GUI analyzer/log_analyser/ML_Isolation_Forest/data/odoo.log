@@ -1,0 +1,50 @@
+2025-04-29 10:00:00,123 15648 INFO db_name odoo.addons.sale.models.sale_order: Order #SO1001 confirmed
+2025-04-29 10:00:01,456 15648 INFO db_name werkzeug: 127.0.0.1 - GET /web/login - 200 OK (0.12s)
+2025-04-29 10:00:02,789 15648 INFO db_name odoo.sql_db: Transaction committed in 0.045s
+2025-04-29 10:00:03,012 15648 INFO db_name odoo.modules.loading: Module 'stock' loaded in 1.2s
+2025-04-29 10:00:04,345 15648 INFO ? odoo.service.db: Database backup started
+2025-04-29 10:00:05,678 15648 DEBUG db_name odoo.addons.mail.models.mail_thread: Processing email with subject: "Order Confirmation"
+2025-04-29 10:00:06,901 15648 DEBUG db_name odoo.http: Request payload: {'product_id': 42, 'qty': 2}
+2025-04-29 10:00:07,234 15648 DEBUG db_name odoo.sql_db: Executing query: SELECT id FROM res_partner WHERE active=True
+2025-04-29 10:00:08,567 15648 DEBUG db_name werkzeug: Session data: {'user_id': 1, 'lang': 'fr_FR'}
+2025-04-29 10:00:09,890 15648 DEBUG db_name odoo.addons.website.models.ir_http: Route matched: /shop/product/42
+2025-04-29 10:00:10,123 15648 WARNING db_name odoo.addons.stock.models.stock_move: Low stock for product ID 42 (qty=3)
+2025-04-29 10:00:11,456 15648 WARNING db_name odoo.sql_db: Slow query (2.4s): SELECT * FROM account_invoice
+2025-04-29 10:00:12,789 15648 WARNING db_name odoo.addons.base.models.ir_cron: Cron job 'update_currency_rates' took 8.7s
+2025-04-29 10:00:13,012 15648 WARNING db_name werkzeug: 127.0.0.1 - POST /web/dataset/call_kw - 400 Bad Request
+2025-04-29 10:00:14,345 15648 WARNING db_name odoo.addons.auth_signup.models.res_users: Failed login attempt for admin (IP: 192.168.1.100)
+2025-04-29 10:00:15,678 15648 ERROR db_name odoo.sql_db: Connection lost to database server
+2025-04-29 10:00:16,901 15648 ERROR db_name werkzeug: 500 Internal Server Error - /web/login (Traceback)
+2025-04-29 10:00:17,234 15648 ERROR db_name odoo.addons.mail.models.mail_server: SMTP Connection Failed (host: smtp.gmail.com)
+2025-04-29 10:00:18,567 15648 ERROR db_name odoo.addons.website.models.ir_http: 404 Not Found - /nonexistent-page
+2025-04-29 10:00:19,890 15648 ERROR db_name odoo.addons.stock.models.stock_move: Inventory discrepancy detected (Product ID: 42)
+2025-04-29 10:00:20,123 15648 CRITICAL db_name odoo.sql_db: Database corruption detected in table 'ir_model_data'
+2025-04-29 10:00:21,456 15648 CRITICAL db_name odoo.addons.base.models.ir_cron: Critical cron failure - system halted
+2025-04-29 10:00:22,789 15648 CRITICAL db_name werkzeug: Fatal WSGI error - restarting server
+2025-04-29 10:00:23,012 15648 CRITICAL db_name odoo.service.server: Odoo server out of memory (RAM)
+2025-04-29 10:00:24,345 15648 CRITICAL db_name : Failed to start Odoo services (missing dependencies)
+2025-04-29 03:15:00,000 15648 INFO ? odoo.addons.hr.models.employee: Unusual login at night (User ID: 42, IP: 185.143.223.1)
+2025-04-29 10:00:25,678 15648 ERROR db_name odoo.sql_db: Query took 32.1s (Deadlock detected)
+2025-04-29 10:00:26,901 15648 DEBUG db_name odoo.addons.base.models.ir_model: SQL injection attempt detected: DROP TABLE res_users
+2025-04-29 10:00:27,234 15648 INFO db_name werkzeug: 127.0.0.1 - GET /web/database/manager - 200 OK (0.001s) # Durée suspecte
+2025-04-29 10:00:28,567 15648 WARNING db_name odoo.addons.account.models.invoice: 100+ invoices generated in 1s
+2025-04-29 10:00:29,890 15648 ERROR db_name : (Missing module/message)
+2025-04-29 10:00:30,123 15648 INFO ? : (Empty log line)
+2025-04-29 10:00:31,456 15648 DEBUG db_name odoo.addons: Malformed log entry
+2025-04-29 10:00:32,789 15648 CRITICAL : Server crash (no details)
+2025-04-29 10:00:33,012 15648 WARNING db_name werkzeug: - - [No timestamp] "GET /" -
+2025-04-29 10:00:34,345 15648 ERROR db_name odoo.addons.website.models.ir_http: 404 Not Found - /broken-link
+2025-04-29 10:00:34,350 15648 ERROR db_name odoo.addons.website.models.ir_http: 404 Not Found - /broken-link
+2025-04-29 10:00:34,355 15648 ERROR db_name odoo.addons.website.models.ir_http: 404 Not Found - /broken-link
+2025-04-29 10:00:34,360 15648 ERROR db_name odoo.addons.website.models.ir_http: 404 Not Found - /broken-link
+2025-04-29 10:00:34,365 15648 ERROR db_name odoo.addons.website.models.ir_http: 404 Not Found - /broken-link
+2025-04-29 02:05:17,123 15648 INFO db_name odoo.addons.account.models.invoice: Mass export of 500+ invoices started
+2025-04-29 02:05:18,456 15648 DEBUG db_name odoo.sql_db: Executing: DELETE FROM ir_attachment WHERE create_date < '2025-01-01'
+2025-04-29 02:05:19,789 15648 INFO db_name werkzeug: 192.168.1.66 - GET /web/database/manager - 200 OK
+2025-04-29 02:05:20,012 15648 WARNING db_name odoo.addons.base.models.ir_cron: Cron 'backup_database' modified at runtime
+2025-04-29 02:05:21,345 15648 CRITICAL db_name odoo.service.db: Database 'prod_db' dropped by user ID 1
+2025-04-29 10:00:35,678 15648 INFO db_name werkzeug: 127.0.0.1 - POST /web/dataset/call_kw - 200 OK (0.001s) # Durée impossible
+2025-04-29 10:00:36,901 15648 ERROR db_name werkzeug: 185.143.223.1 - GET /phpmyadmin - 404 Not Found (Scan attempt)
+2025-04-29 10:00:37,234 15648 INFO db_name werkzeug: 127.0.0.1 - GET /web/database/selector?debug=1 - 200 OK
+2025-04-29 10:00:38,567 15648 WARNING db_name werkzeug: 10.0.0.3 - POST /xmlrpc/2/common - Brute force attempt (50 reqs/sec)
+2025-04-29 10:00:39,890 15648 CRITICAL db_name werkzeug: 127.0.0.1 - GET /web/login?payload=%3Cscript%3Ealert(1)%3C/script%3E - XSS Attempt
