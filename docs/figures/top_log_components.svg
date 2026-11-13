@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="450.0" y="38" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#172033">Composants Odoo les plus représentés</text>
+<text x="198" y="311.5" text-anchor="end" font-family="Arial" font-size="13" fill="#374151">unknown</text>
+<rect x="210" y="161.0" width="645.0" height="236.5" rx="4" fill="#0f766e"/>
+<text x="863.0" y="311.5" font-family="Arial" font-size="13" fill="#172033">5635</text>
+<text x="450.0" y="545" text-anchor="middle" font-family="Arial" font-size="14" fill="#374151">Nombre d'événements</text>
+</svg>
